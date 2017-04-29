@@ -1,0 +1,1 @@
+Here I will begin placing all of the Emoji Scale Digital Media Assets so that Developers can use the Emoji Scale PAAS. Hope you bring care, joy and delight. Mark @ AgileMinder.com 415/316-8449
